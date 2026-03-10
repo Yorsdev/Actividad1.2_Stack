@@ -1,7 +1,15 @@
+import java.util.Scanner;
+
 public class EditorPila {
-    private Pila pilaUndo = new Pila();
-    private Pila pilaRedo = new Pila();
+    private PilaEjecucion pilaUndo;
+    private PilaEjecucion pilaRedo;
     private Scanner sc = new Scanner(System.in);
+
+    public EditorPila() {
+        this.pilaUndo = new PilaEjecucion();
+        this.pilaRedo = new PilaEjecucion();
+        this.sc = new Scanner(System.in);
+    }
 
     public static void main(String[] args) {
         new EditorPila().menu();

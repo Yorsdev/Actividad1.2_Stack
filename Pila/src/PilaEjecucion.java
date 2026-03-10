@@ -1,30 +1,28 @@
-public class pilaEjecucion {
+import java.util.ArrayList;
+
+public class PilaEjecucion {
 
     private final ArrayList<String> stackList;
-    public Pila() {
+
+    public PilaEjecucion() {
         this.stackList = new ArrayList<>();
     }
 
     public void push(String value) {
-
         stackList.add(value);
     }
 
     public String pop() {
         if (isEmpty()) {
-            System.out.println("Stack is empty. Cannot pop.");
+            System.out.println("Pila vacía. No se puede hacer pop.");
             return null;
-
         } else {
-            String value = stackList.remove(stackList.size() - 1);
-            //stackList.removeLast();
-            return value;
+            return stackList.remove(stackList.size() - 1);
         }
     }
 
     public String peek() {
         if (!isEmpty()) {
-            //return stackList.getLast();
             return stackList.get(stackList.size() - 1);
         } else {
             System.out.println("Pila vacía. No se puede hacer peek.");
@@ -39,13 +37,16 @@ public class pilaEjecucion {
     public int size() {
         return stackList.size();
     }
+
     public void clear() {
         stackList.clear();
     }
 
     @Override
     public String toString() {
-        if (isEmpty()) {return "[]";}
+        if (isEmpty()) {
+            return "[]";
+        }
         StringBuilder sb = new StringBuilder("[");
         for (int i = stackList.size() - 1; i >= 0; i--) {
             sb.append("\"").append(stackList.get(i)).append("\"");
@@ -53,6 +54,4 @@ public class pilaEjecucion {
         }
         return sb.append("] <- cima").toString();
     }
-
-
 }
