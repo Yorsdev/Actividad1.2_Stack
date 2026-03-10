@@ -51,6 +51,16 @@ Interactúa con el menú:
 5: Salir
 
 📸 Ejemplo de ejecución
+
+<img width="1920" height="1080" alt="Captura desde 2026-03-09 22-26-09" src="https://github.com/user-attachments/assets/6cb30487-a7b8-4e06-8331-7f63f9f42ca6" />
+<img width="1920" height="1080" alt="Captura desde 2026-03-09 22-26-12" src="https://github.com/user-attachments/assets/3b11bdae-fb4e-4a86-a4a2-7579480c5948" />
+<img width="1920" height="1080" alt="Captura desde 2026-03-09 22-26-16" src="https://github.com/user-attachments/assets/922a66aa-8389-4271-8657-f17710b90a84" />
+<img width="1920" height="1080" alt="Captura desde 2026-03-09 22-26-38" src="https://github.com/user-attachments/assets/20f16c81-4d00-4d92-96e6-a932e0cc1d83" />
+
+
+
+
+
 text
 === EDITOR CON PILAS ===
 1. Escribir línea
